@@ -6,13 +6,13 @@
 $\color{#༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}{\textsf{༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}}$
   
 <p align="center"> 
-$\small\color{#7A0606}{\textsf{𝔱𝔥𝔢 𝔡𝔬𝔤𝔤𝔬𝔫𝔢}}$ 
+$\small\color{#7A0606}{\textsf{𝘴𝘸𝘪𝘯𝘨, 𝘣𝘰𝘺}}$ 
 
 <p align="center">
 <img width="150" height="50" alt="Untitled168_20261120193702-removebg-preview" src="https://github.com/user-attachments/assets/656b536b-e752-43a2-b03e-e8777578111e" />
 
 <p align="center">
-$\small\color{#7A0606}{\textsf{𝔤𝔦𝔯𝔩 𝔦𝔰 𝔪𝔦𝔫𝔢!}}$
+$\small\color{#7A0606}{\textsf{𝘣𝘳𝘰𝘵𝘩𝘦𝘳 𝘴𝘸𝘪𝘯𝘨!}}$
 
 <p align="center">
 $\color{#༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}{\textsf{༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}}$
