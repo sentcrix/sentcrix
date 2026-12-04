@@ -12,7 +12,7 @@ $\small\color{#7A0606}{\textsf{𝘴𝘸𝘪𝘯𝘨, 𝘣𝘰𝘺}}$
 <img width="150" height="50" alt="Untitled168_20261120193702-removebg-preview" src="https://github.com/user-attachments/assets/656b536b-e752-43a2-b03e-e8777578111e" />
 
 <p align="center">
-$\small\color{#7A0606}{\textsf{𝘣𝘳𝘰𝘵𝘩𝘦𝘳 𝘴𝘸𝘪𝘯𝘨!}}$
+$\small\color{#7A0606}{\textsf{𝘣𝘳𝘰𝘵𝘩𝘦𝘳, 𝘴𝘸𝘪𝘯𝘨!}}$
 
 <p align="center">
 $\color{#༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}{\textsf{༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}}$
@@ -23,7 +23,12 @@ $\color{#༄࿔◞ ❆────༄࿔◞────❆ ༄࿔◞}{\textsf{�
 <p align="center">
   <a href="https://sending.atabook.org/">𝔞𝔱𝔞</a>
 </p>
+
   
+<p align="center"> 
+$\small\color{#7A0606}{\textsf{𝔟𝔯𝔬𝔱𝔥𝔢𝔯 𝔰𝔴𝔦𝔫𝔤 . 𝔠𝔞𝔯𝔞𝔳𝔞𝔫 𝔭𝔞𝔩𝔞𝔠𝔢}}$ 
+
+
 
 
 
